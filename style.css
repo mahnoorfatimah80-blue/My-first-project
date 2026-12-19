@@ -76,6 +76,7 @@ body {
     min-height: 590px;
     padding: 80px 10%;
     display: flex;
+    flex-direction: row;
     align-items: center;
     justify-content: space-between;
     gap: 55px;
@@ -120,22 +121,7 @@ body {
     margin-bottom: 30px;
 }
 
-/* HERO IMAGE - FIRST CIRCLE */
-
-/* NEW HERO LAYOUT */
-
-.hero {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    gap: 50px;
-}
-
-.hero-content {
-    flex: 1;
-    max-width: 650px;
-}
+/* FIRST PHOTO - HOME CIRCLE */
 
 .hero-photo {
     width: 300px;
@@ -151,24 +137,11 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center;
     display: block;
+    border-radius: 50%;
 }
 
-/* MOBILE RESPONSIVENESS */
-
-@media (max-width: 750px) {
-    .hero {
-        flex-direction: column;
-        text-align: center;
-        align-items: center;
-    }
-
-    .hero-photo {
-        width: 240px;
-        height: 240px;
-        min-width: 240px;
-    }
-}
 /* BUTTON */
 
 .btn {
@@ -209,216 +182,8 @@ body {
     font-size: 16px;
 }
 
-/* ABOUT ME IMAGE - SECOND CIRCLE */
+/* SECOND PHOTO - ABOUT ME CIRCLE */
 
-.about-pic {
-    width: 220px;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 3px solid var(--blue);
-    display: block;
-    margin: 25px 0 30px;
-    box-shadow: 0 0 35px #38bdf822;
-}
-
-/* EDUCATION */
-
-.timeline {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 22px;
-}
-
-.timeline-card,
-.info-card,
-.language-card,
-.contact-card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 28px;
-    transition: 0.3s;
-}
-
-.timeline-card:hover,
-.info-card:hover,
-.language-card:hover,
-.contact-card:hover {
-    transform: translateY(-5px);
-    border-color: var(--blue);
-}
-
-.year,
-.number {
-    color: var(--blue);
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 2px;
-}
-
-.timeline-card h3,
-.info-card h3,
-.contact-card h3 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 19px;
-    margin: 12px 0;
-}
-
-.timeline-card h4 {
-    color: var(--blue);
-    margin-bottom: 12px;
-}
-
-.timeline-card p,
-.info-card p {
-    color: var(--muted);
-    font-size: 14px;
-}
-
-/* SKILLS AND WORKSHOPS */
-
-.card-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-}
-
-.info-card h3 {
-    color: #d9edff;
-}
-
-/* INTERESTS */
-
-.interest-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.interest-list span {
-    padding: 12px 22px;
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 7px;
-    color: #cce9fa;
-    transition: 0.3s;
-}
-
-.interest-list span:hover {
-    border-color: var(--blue);
-    color: var(--blue);
-}
-
-/* LANGUAGES */
-
-.language-list {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 20px;
-}
-
-.language-card h3 {
-    color: var(--blue);
-    font-size: 20px;
-}
-
-/* CONTACT */
-
-.contact-card {
-    max-width: 550px;
-}
-
-.contact-card h3 {
-    color: white;
-    font-size: 24px;
-}
-
-.contact-card > p {
-    color: var(--muted);
-    margin-top: 15px;
-}
-
-.contact-card a {
-    color: var(--blue);
-    text-decoration: none;
-    overflow-wrap: anywhere;
-}
-
-.contact-note {
-    font-size: 13px;
-}
-
-/* FOOTER */
-
-footer {
-    text-align: center;
-    padding: 30px 15px;
-    background: #050a13;
-    color: var(--muted);
-    font-size: 13px;
-}
-
-/* MOBILE RESPONSIVENESS */
-
-@media (max-width: 750px) {
-
-    .navbar {
-        justify-content: center;
-    }
-
-    .nav-links {
-        justify-content: center;
-        gap: 13px;
-    }
-
-    .hero {
-        flex-direction: column-reverse;
-        align-items: center;
-        text-align: center;
-        padding: 65px 7%;
-        gap: 35px;
-    }
-
-    .hero-mark {
-        width: 240px;
-        height: 240px;
-        min-width: 240px;
-    }
-
-    .hero-content {
-        width: 100%;
-    }
-
-    .hero h1 {
-        font-size: 40px;
-    }
-
-    .hero h2 {
-        font-size: 19px;
-    }
-
-    .section {
-        padding: 65px 7%;
-    }
-
-    .section h2 {
-        font-size: 29px;
-    }
-
-    .about-pic {
-        width: 190px;
-        height: 190px;
-        margin: 25px auto 30px;
-    }
-}
-
-}#about img {
-    width: 190px !important;
-    height: 190px !important;
-    max-width: 190px !important;
-    border-radius: 50% !important;
-    object-fit: cover !important;
-    display: block !important;
-    margin: 25px auto !important;
-}
+#about .about-pic,
+#about img {
+    width
