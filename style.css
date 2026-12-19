@@ -4,7 +4,7 @@
     --background: #120b08;
     --surface: #1a100c;
     --card: #281911;
-    --blue: #c49a78;
+
     --white: #f5e9dc;
     --muted: #c4ad9b;
     --border: #493326;
@@ -137,7 +137,9 @@ body {
 .hero-photo img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
+    object-position:center;
+    border-radius:50%;
 }
 
 /* SECTIONS */
