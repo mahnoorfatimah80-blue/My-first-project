@@ -4,10 +4,11 @@
     --background: #120b08;
     --surface: #1a100c;
     --card: #281911;
-    --blue: #c49a78;
+
     --white: #f5e9dc;
     --muted: #c4ad9b;
     --border: #493326;
+    --blue: #c49a78;
 }
 
 * {
@@ -75,10 +76,4 @@ body {
 .hero {
     min-height: 590px;
     padding: 80px 10%;
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    gap: 55px;
-    background:
-        radial-gradient(ellipse at 85% 30%, #3b281d 0%, transparent 42
+       
