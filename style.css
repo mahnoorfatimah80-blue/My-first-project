@@ -135,52 +135,5 @@ body {
 }
 
 .hero-photo img {
-    width:.hero-photo {
-    width: 240px;
-    height: 240px;
-    min-width: 240px;
-}
+    width:
 
-.section {
-    padding: 65px 7%;
-}
-
-.timeline {
-    grid-template-columns: 1fr;
-}
-
-.card-grid {
-    grid-template-columns: 1fr;
-}
-
-.section h2 {
-    font-size: 30px;
-}
-
-#about img.about-profile-pic {
-    margin: 25px auto 30px;
-}
-
-.nav-links {
-    gap: 12px;
-}
-
-}
-
-@media (max-width: 450px) {
-.hero h1 {
-font-size: 38px;
-}
-
-.hero h2 {
-    font-size: 18px;
-}
-
-.navbar {
-    justify-content: center;
-}
-
-.nav-links {
-    justify-content: center;
-}
-       
