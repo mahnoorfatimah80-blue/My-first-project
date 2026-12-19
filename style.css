@@ -214,4 +214,18 @@ body {
     .nav-links {
         justify-content: center;
     }
+.hero-content a {
+    display: inline-block;
+    background-color: #c49a78;
+    color: #120b08;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s ease;}
+
+.hero-content a:hover {
+    background-color: #d6ad8c;
+    transform: translateY(-3px);
 }
