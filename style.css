@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
-}:root {
+:root {
     --background: #080f1d;
     --surface: #101d30;
     --card: #14243a;
@@ -9,7 +9,6 @@
     --muted: #a4b3c7;
     --border: #263b55;
 }
-
 
 * {
     margin: 0;
@@ -192,4 +191,4 @@ body {
     border-radius: 50% !important;
     display: block !important;
     flex: 0 0 190px !important;
-}
+} 
