@@ -139,8 +139,7 @@ body {
     height: 100%;
     object-fit: cover;
     object-position: center;
-    display: block;
-    border-radius: 50%;
+    transform: scale(1.15)
 }
 
 /* BUTTON */
