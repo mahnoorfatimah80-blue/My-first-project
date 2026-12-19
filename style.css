@@ -1,19 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
-:root {
-    -#about img.about-profile-pic {
-    width: 190px !important;
-    height: 190px !important;
-    min-width: 190px !important;
-    max-width: 190px !important;
-    aspect-ratio: 1 / 1 !important;
-    object-fit: cover !important;
-    border-radius: 50% !important;
-    border: 3px solid #8B5E3C !important;
-    display: block !important;
-    flex: 0 0 190px !important;
+}:root {
+    --background: #080f1d;
+    --surface: #101d30;
+    --card: #14243a;
+    --blue: #38bdf8;
+    --white: #f1f5f9;
+    --muted: #a4b3c7;
+    --border: #263b55;
 }
-}
+
 
 * {
     margin: 0;
