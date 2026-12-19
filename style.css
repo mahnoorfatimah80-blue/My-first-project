@@ -344,5 +344,32 @@ profile-pic {
     border-radius: 15px;
     display: block;
     margin: 30px auto;
+}.hero-mark {
+    width: 280px;
+    height: 280px;
+    min-width: 280px;
+    border: 1px solid #38bdf8;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: rgba(56, 189, 248, 0.04);
+    margin: auto 40px;
+}
+
+.hero-mark span {
+    font-size: 75px;
+    font-weight: 700;
+    color: #38bdf8;
+}
+
+.hero-mark p {
+    color: #cbd5e1;
+    font-size: 12px;
+    letter-spacing: 3px;
+    line-height: 1.8;
+    margin-top: 15px;
 }
 
