@@ -186,4 +186,13 @@ body {
 
 #about .about-pic,
 #about img {
-    width
+    width: 190px !important;
+    height: 190px !important;
+    max-width: 190px !important;
+    min-width: 190px !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    border-radius: 50% !important;
+    display: block !important;
+    margin: 25px 0 30px !important;
+}
