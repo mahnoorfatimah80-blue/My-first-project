@@ -140,6 +140,7 @@ body {
     object-fit: contain;
     object-position:center;
     transform: scale(1.15)
+    border-radius:50%;
 }
 
 /* SECTIONS */
