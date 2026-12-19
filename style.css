@@ -4,10 +4,11 @@
     --background: #120b08;
     --surface: #1a100c;
     --card: #281911;
-    --blue: #c49a78;
+
     --white: #f5e9dc;
     --muted: #c4ad9b;
     --border: #493326;
+    --blue: #c49a78;
 }
 
 * {
@@ -135,5 +136,104 @@ body {
 }
 
 .hero-photo img {
-    width:
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover !important;
+    object-position: center;
+    transform: scale(1.3);
+    border-radius: 50%;
+}
 
+/* SECTIONS */
+
+.section {
+    padding: 65px 7%;
+}
+
+/* ABOUT PHOTO */
+
+#about img.about-profile-pic {
+    margin: 25px auto 30px;
+}
+
+/* BUTTON */
+
+.hero-content a {
+    display: inline-block;
+    background-color: #c49a78;
+    color: #120b08;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s ease;
+}
+
+.hero-content a:hover {
+    background-color: #d6ad8c;
+    transform: translateY(-3px);
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 7%;
+        gap: 30px;
+    }
+
+    .hero-photo {
+        order: -1;
+        width: 240px;
+        height: 240px;
+        min-width: 240px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .timeline {
+        grid-template-columns: 1fr;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section h2 {
+        font-size: 30px;
+    }
+
+    #about img.about-profile-pic {
+        margin: 25px auto 30px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+}
