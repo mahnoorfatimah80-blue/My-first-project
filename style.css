@@ -180,19 +180,15 @@ body {
     color: var(--muted);
     max-width: 850px;
     font-size: 16px;
-}
-
-/* SECOND PHOTO - ABOUT ME CIRCLE */
-
-#about .about-pic,
-#about img {
+}S
+#about img.about-profile-pic {
     width: 190px !important;
     height: 190px !important;
-    max-width: 190px !important;
     min-width: 190px !important;
+    max-width: 190px !important;
+    aspect-ratio: 1 / 1 !important;
     object-fit: cover !important;
-    object-position: center !important;
     border-radius: 50% !important;
     display: block !important;
-    margin: 25px 0 30px !important;
+    flex: 0 0 190px !important;
 }
