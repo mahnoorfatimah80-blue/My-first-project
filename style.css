@@ -412,14 +412,13 @@ footer {
         margin: 25px auto 30px;
     }
 }
-/* About Me Profile Picture */
-#about .profile-pic {
-    width: 190px;
-    height: 190px;
-    border-radius: 50%;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-    margin: 25px auto;
-    border: 2px solid #38bdf8;
+
+}#about img {
+    width: 190px !important;
+    height: 190px !important;
+    max-width: 190px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    display: block !important;
+    margin: 25px auto !important;
 }
